@@ -2,9 +2,11 @@ EasyLoRaWAN wiki
 * Sponsored by http://iotthinks.com/
 
 ## Easy LoRa Portal
+* https://thingsboard.io/docs/user-guide/install/ubuntu/
 
 ## Easy LoRaWAN server
 * https://www.chirpstack.io/guides/debian-ubuntu/
+* https://www.chirpstack.io/guides/thingsboard/
 
 ## Easy LoRaWAN gateway
 * https://www.chirpstack.io/gateway-bridge/gateway/
