@@ -1,7 +1,9 @@
 ## Dragino LSN50
 * To use Dragino LSN50 as LoRaWAN node
+* WiKi
+* Manual: [Dragio LSN50 UserManual 1.6.2](http://www.dragino.com/downloads/downloads/LSN50-LoRaST/LSN50_LoRa_Sensor_Node_UserManual_v1.6.2.pdf) and 
+[LSN50_LoRa_Sensor_Node_UserManual_v1.6.2.pdf](https://github.com/IoTThinks/EasyLoRaWAN/files/4569346/LSN50_LoRa_Sensor_Node_UserManual_v1.6.2.pdf)
 
-### 1. Hardware
 ## 1. Hardware
 ### 1.1 Pin locations
 ![EasyLoRaLowPowerNode-Pinout](https://user-images.githubusercontent.com/29994971/63254888-bfccc480-c29e-11e9-83df-536f730e591d.png)
