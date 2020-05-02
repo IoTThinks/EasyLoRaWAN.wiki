@@ -16,3 +16,6 @@ EasyLoRaWAN wiki
 * https://www.chirpstack.io/gateway-bridge/gateway/
 
 ## Easy LoRaWAN node
+* Ref: https://www.thethingsnetwork.org/forum/t/overview-of-lorawan-libraries-howto/24692/17
+* https://github.com/mcci-catena/arduino-lmic
+* https://github.com/mcci-catena/arduino-lorawan
