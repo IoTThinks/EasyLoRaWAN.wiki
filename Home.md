@@ -19,4 +19,4 @@
 * Ref: https://www.thethingsnetwork.org/forum/t/overview-of-lorawan-libraries-howto/24692/17
 * https://github.com/mcci-catena/arduino-lmic
 * https://github.com/mcci-catena/arduino-lorawan
-* https://learn.adafruit.com/the-things-network-for-feather/arduino-setup
+* https://learn.adafruit.com/the-things-network-for-feather?view=all
