@@ -1,8 +1,9 @@
 ## Dragino LSN50
 * To use Dragino LSN50 as LoRaWAN node
-* WiKi
 * Manual: [Dragio LSN50 UserManual 1.6.2](http://www.dragino.com/downloads/downloads/LSN50-LoRaST/LSN50_LoRa_Sensor_Node_UserManual_v1.6.2.pdf) and 
 [LSN50_LoRa_Sensor_Node_UserManual_v1.6.2.pdf](https://github.com/IoTThinks/EasyLoRaWAN/files/4569346/LSN50_LoRa_Sensor_Node_UserManual_v1.6.2.pdf)
+* Hardware is Dragino LSN50 v1.0: https://wiki.dragino.com/index.php?title=Lora_Sensor_Node-LSN50
+* Internal LoRaST module: https://wiki.dragino.com/index.php?title=LoRa_ST
 
 ## 1. Hardware
 ### 1.1 Pin locations
@@ -42,4 +43,5 @@ STLink v2 will show up in USB Device, not Ports (COM & LPT)
 * PA3 -> TX
 
 ## 3. Programming guides
+### 3.1 AT Commands
 
