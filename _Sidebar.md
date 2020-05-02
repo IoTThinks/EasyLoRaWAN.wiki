@@ -8,8 +8,8 @@ Easy LoRa WiKi
 ## 3. Easy LoRaWAN Server - ChirpStack
 
 ## 4. Easy LoRaWAN Gateway
-### [5.1 Easy LoRaWAN Gateway](../wiki/EasyLoRaWANGateway)
-### [5.2 Dragino LG01 Gateway](../wiki/DraginoLG01Gateway)
+### [4.1 Easy LoRaWAN Gateway](../wiki/EasyLoRaWANGateway)
+### [4.2 Dragino LG01 Gateway](../wiki/DraginoLG01Gateway)
 
 ## 5. Easy LoRaWAN Node
 ### [5.1 Easy LoRaWAN Node](../wiki/EasyLoRaWANNode)
