@@ -6,10 +6,8 @@
 * Internal LoRaST module: https://wiki.dragino.com/index.php?title=LoRa_ST
 * All manuals for LoRaST: http://www.dragino.com/downloads/index.php?dir=LSN50-LoRaST/
 
-Outside
 ![image](https://user-images.githubusercontent.com/29994971/80895239-c60baf80-8d0c-11ea-9780-17d1db9850da.png)
 
-Inside
 ![image](https://user-images.githubusercontent.com/29994971/80895246-cb68fa00-8d0c-11ea-8de8-b321968197ff.png)
 
 ## 1. Hardware
