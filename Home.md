@@ -4,8 +4,7 @@
 ![EasyLoRaWAN](https://user-images.githubusercontent.com/29994971/80795184-fe54a600-8bc5-11ea-80ed-158525735387.png)
 
 ## LoRaWAN specification
-* 
-https://lora-alliance.org/lorawan-for-developers
+* https://lora-alliance.org/lorawan-for-developers
 
 ## Easy LoRa Portal
 * https://thingsboard.io/docs/user-guide/install/ubuntu/
@@ -25,3 +24,4 @@ https://lora-alliance.org/lorawan-for-developers
 * https://github.com/mcci-catena/arduino-lorawan
 * https://learn.adafruit.com/the-things-network-for-feather?view=all
 * https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973/3
+* https://www.chirpstack.io/application-server/use/devices/
