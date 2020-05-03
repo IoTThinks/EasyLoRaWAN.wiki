@@ -14,7 +14,7 @@ Original at https://github.com/dragino/Lora/blob/master/LoRaST/v1.0/LoRa%20ST%20
 ![stm32L0](https://user-images.githubusercontent.com/29994971/55408675-b3173080-558a-11e9-8747-4baf99477c76.jpg)
 
 ## 2. Connect to hardware
-### 2.1 Use STLink v2 to upload code
+### 2.1 Use STLink v2 to upload code (Optional)
 #### STLink v2 USB
 Driver is at https://www.st.com/en/development-tools/st-link-v2.html#tools-software
 ![stlink](https://user-images.githubusercontent.com/29994971/55932515-38b67280-5c54-11e9-85ab-d6fdeee5cf2b.png)
