@@ -3,6 +3,10 @@
 
 ![EasyLoRaWAN](https://user-images.githubusercontent.com/29994971/80795184-fe54a600-8bc5-11ea-80ed-158525735387.png)
 
+## LoRaWAN specification
+* 
+https://lora-alliance.org/lorawan-for-developers
+
 ## Easy LoRa Portal
 * https://thingsboard.io/docs/user-guide/install/ubuntu/
 
