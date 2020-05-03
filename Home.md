@@ -5,7 +5,7 @@
 
 ## LoRaWAN specification
 * https://lora-alliance.org/lorawan-for-developers
-* Regional parameters: https://www.google.com/url?sa=t&source=web&rct=j&url=https://lora-alliance.org/sites/default/files/2018-07/lorawan_regional_parameters_v1.0.3reva_0.pdf&ved=2ahUKEwj83_yhopfpAhUPx4sBHQvxDEsQFjAAegQIAhAB&usg=AOvVaw1m6CadJFkgG4LoNkbuG2fv
+* Regional parameters v1.0.3: https://www.google.com/url?sa=t&source=web&rct=j&url=https://lora-alliance.org/sites/default/files/2018-07/lorawan_regional_parameters_v1.0.3reva_0.pdf&ved=2ahUKEwj83_yhopfpAhUPx4sBHQvxDEsQFjAAegQIAhAB&usg=AOvVaw1m6CadJFkgG4LoNkbuG2fv
 
 ## Easy LoRa Portal
 * https://thingsboard.io/docs/user-guide/install/ubuntu/
