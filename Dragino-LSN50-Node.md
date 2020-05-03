@@ -53,7 +53,7 @@ References:
 * All LoRaST references: http://www.dragino.com/downloads/index.php?dir=LSN50-LoRaST/
 * LSN50 AT Commands v1.6.3: http://www.dragino.com/downloads/downloads/LSN50-LoRaST/DRAGINO_LSN50_AT_Commands_v1.6.3.pdf and [DRAGINO_LSN50_AT_Commands_v1.6.3.pdf](https://github.com/IoTThinks/EasyLoRaWAN/files/4569358/DRAGINO_LSN50_AT_Commands_v1.6.3.pdf)
 
-To join ABP at 470Mhz into Single channel gateway
+To join ABP into Single channel gateway
 * AT+FDR Reset Parameters to Factory Default, Keys Reserve
 * AT+NJM=0 Set to ABP mode
 * AT+ADR=0 Set the Adaptive Data Rate Off
