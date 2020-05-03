@@ -20,3 +20,4 @@
 * https://github.com/mcci-catena/arduino-lmic
 * https://github.com/mcci-catena/arduino-lorawan
 * https://learn.adafruit.com/the-things-network-for-feather?view=all
+* https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973/3
