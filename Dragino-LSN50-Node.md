@@ -4,6 +4,7 @@
 [LSN50_LoRa_Sensor_Node_UserManual_v1.6.2.pdf](https://github.com/IoTThinks/EasyLoRaWAN/files/4569346/LSN50_LoRa_Sensor_Node_UserManual_v1.6.2.pdf)
 * Hardware is Dragino LSN50 v1.0: https://wiki.dragino.com/index.php?title=Lora_Sensor_Node-LSN50
 * Internal LoRaST module: https://wiki.dragino.com/index.php?title=LoRa_ST
+* All manuals for LoRaST: http://www.dragino.com/downloads/index.php?dir=LSN50-LoRaST/
 
 ## 1. Hardware
 ### 1.1 Pin locations
@@ -44,6 +45,10 @@ STLink v2 will show up in USB Device, not Ports (COM & LPT)
 
 ## 3. Programming guides
 ### 3.1 AT Commands
+References:
+* All LoRaST references: http://www.dragino.com/downloads/index.php?dir=LSN50-LoRaST/
+* LSN50 AT Commands v1.6.3: http://www.dragino.com/downloads/downloads/LSN50-LoRaST/DRAGINO_LSN50_AT_Commands_v1.6.3.pdf and [DRAGINO_LSN50_AT_Commands_v1.6.3.pdf](https://github.com/IoTThinks/EasyLoRaWAN/files/4569358/DRAGINO_LSN50_AT_Commands_v1.6.3.pdf)
+
 To join ABP at 470Mhz into Single channel gateway
 * AT+FDR Reset Parameters to Factory Default, Keys Reserve
 * AT+NJM=0 Set to ABP mode
