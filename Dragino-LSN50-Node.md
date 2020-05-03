@@ -44,4 +44,14 @@ STLink v2 will show up in USB Device, not Ports (COM & LPT)
 
 ## 3. Programming guides
 ### 3.1 AT Commands
+To join ABP at 470Mhz into Single channel gateway
+* AT+FDR Reset Parameters to Factory Default, Keys Reserve
+* AT+NJM=0 Set to ABP mode
+* AT+ADR=0 Set the Adaptive Data Rate Off
+* AT+DR=5 Set Data Rate (Set AT+DR=3 for 915 band)
+* AT+TDC=300000 Set transmit interval to 5 minutes
+* AT+CHS=868400000 Set transmit frequency to 868.4Mhz
+* AT+DADDR=26 01 1A F1 Set Device Address to 26 01 1A F1
+* ATZ Reset MCU
+
 
