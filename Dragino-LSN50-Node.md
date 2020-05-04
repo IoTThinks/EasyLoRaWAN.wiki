@@ -47,7 +47,10 @@ STLink v2 will show up in USB Device, not Ports (COM & LPT)
 * PA2 -> RX
 * PA3 -> TX
 
-## 3. Programming guides
+## 3. Update LoRaWAN firmware
+* STM32 Flasher: https://www.st.com/en/development-tools/flasher-stm32.html
+
+## 4. Programming guides
 ### 3.1 AT Commands
 References:
 * All LoRaST references: http://www.dragino.com/downloads/index.php?dir=LSN50-LoRaST/
