@@ -1,10 +1,10 @@
 ## Dragino LSN50
-* To use Dragino LSN50 as LoRaWAN node
+To use Dragino LSN50 as LoRaWAN node
 * Manual: [Dragio LSN50 UserManual 1.6.2](http://www.dragino.com/downloads/downloads/LSN50-LoRaST/LSN50_LoRa_Sensor_Node_UserManual_v1.6.2.pdf) and 
 [LSN50_LoRa_Sensor_Node_UserManual_v1.6.2.pdf](https://github.com/IoTThinks/EasyLoRaWAN/files/4569346/LSN50_LoRa_Sensor_Node_UserManual_v1.6.2.pdf)
 * Hardware is Dragino LSN50 v1.0: https://wiki.dragino.com/index.php?title=Lora_Sensor_Node-LSN50
 * Internal LoRaST module: https://wiki.dragino.com/index.php?title=LoRa_ST
-* All manuals for LoRaST: http://www.dragino.com/downloads/index.php?dir=LSN50-LoRaST/
+* All firmware and manuals for LoRaST: http://www.dragino.com/downloads/index.php?dir=LSN50-LoRaST/
 
 ![image](https://user-images.githubusercontent.com/29994971/80895239-c60baf80-8d0c-11ea-9780-17d1db9850da.png)
 
