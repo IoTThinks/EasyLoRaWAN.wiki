@@ -81,9 +81,9 @@ To join ABP into Single channel gateway
 * AT+FDR Reset Parameters to Factory Default, Keys Reserve
 * AT+NJM=0 Set to ABP mode
 * AT+ADR=0 Set the Adaptive Data Rate Off
-* AT+DR=5 Set Data Rate (Set AT+DR=3 for 915 band)
+* AT+DR=0 Set Data Rate (SF10, 125Khz)
 * AT+TDC=300000 Set transmit interval to 5 minutes
-* AT+CHS=868400000 Set transmit frequency to 868.4Mhz
+* AT+CHS=470000000 Single channel mode
 * AT+DADDR=26 01 1A F1 Set Device Address to 26 01 1A F1
 * ATZ Reset MCU
 
