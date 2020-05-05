@@ -56,6 +56,7 @@ STLink v2 will show up in USB Device, not Ports (COM & LPT)
 ![image](https://user-images.githubusercontent.com/29994971/81033640-8ab0e280-8ebe-11ea-9c46-5727c92ccb82.png)
 
 Select the first one.
+
 ![image](https://user-images.githubusercontent.com/29994971/81033710-cd72ba80-8ebe-11ea-8826-8d1376b197f4.png)
 
 ![image](https://user-images.githubusercontent.com/29994971/81033745-ec714c80-8ebe-11ea-9ef2-e95fc75bb766.png)
