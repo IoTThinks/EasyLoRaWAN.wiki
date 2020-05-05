@@ -87,4 +87,6 @@ To join ABP into Single channel gateway
 * AT+DADDR=26 01 1A F1 Set Device Address to 26 01 1A F1
 * ATZ Reset MCU
 
+Data rate
 
+![image](https://user-images.githubusercontent.com/29994971/81037378-acb16180-8ecc-11ea-97dc-47105cc3b6cf.png)
