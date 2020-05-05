@@ -71,6 +71,11 @@ References:
 * All LoRaST references: http://www.dragino.com/downloads/index.php?dir=LSN50-LoRaST/
 * LSN50 AT Commands v1.6.3: http://www.dragino.com/downloads/downloads/LSN50-LoRaST/DRAGINO_LSN50_AT_Commands_v1.6.3.pdf and [DRAGINO_LSN50_AT_Commands_v1.6.3.pdf](https://github.com/IoTThinks/EasyLoRaWAN/files/4569358/DRAGINO_LSN50_AT_Commands_v1.6.3.pdf)
 
+Use UART TTL
+* Speed **9600**
+* Data 8 bit, Parity none, Stop bits 1, Flow control none.
+![image](https://user-images.githubusercontent.com/29994971/81036936-25afb980-8ecb-11ea-8aa7-abdb50a04229.png)
+
 To join ABP into Single channel gateway
 * AT+FDR Reset Parameters to Factory Default, Keys Reserve
 * AT+NJM=0 Set to ABP mode
