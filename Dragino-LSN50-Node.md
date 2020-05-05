@@ -49,7 +49,8 @@ STLink v2 will show up in USB Device, not Ports (COM & LPT)
 
 ## 3. Update LoRaWAN firmware
 * STM32 Flasher: https://www.st.com/en/development-tools/flasher-stm32.html
-* Use USB UART TTL to upload: Plug in battery, switch to ISP, reset board
+* Use USB UART TTL to upload: Plug in battery, switch to ISP and reset board
+* After finish uploading, swith to Flash and reset board to run.
 
 ![image](https://user-images.githubusercontent.com/29994971/81033508-22620100-8ebe-11ea-8f52-723af007b8b3.png)
 
