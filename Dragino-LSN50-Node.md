@@ -88,5 +88,6 @@ To join ABP into Single channel gateway
 * ATZ Reset MCU
 
 Data rate
+* https://docs.exploratory.engineering/lora/dr_sf/
 
 ![image](https://user-images.githubusercontent.com/29994971/81059068-ecdb0900-8ef9-11ea-8381-2255424d82b0.png)
