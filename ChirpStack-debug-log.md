@@ -8,3 +8,5 @@ application/1/device/a840410001818163/rx {"applicationID":"1","applicationName":
 * mosquitto_sub -t "application/1/device/+/+" -v
 application/1/device/a840410001818163/ack {"applicationID":"1","applicationName":"Easy_LoRaWAN_Application_01","deviceName":"LSN50_01","devEUI":"a840410001818163","acknowledged":false,"fCnt":84}
 
+* mosquitto_sub -t "application/1/device/a840410001818163/ack" -v
+
