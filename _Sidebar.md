@@ -6,6 +6,7 @@ Easy LoRa WiKi
 ## 2. Easy LoRa Portal - ThingsBoard
 
 ## 3. Easy LoRaWAN Server - ChirpStack
+### [3.3 Debug log](../wiki/ChirpStack-debug-log)
 
 ## 4. Easy LoRaWAN Gateway
 ### [4.1 Easy LoRaWAN Gateway](../wiki/Easy-LoRaWAN-Gateway)
