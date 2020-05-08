@@ -91,13 +91,3 @@ Data rate
 * https://docs.exploratory.engineering/lora/dr_sf/
 
 ![image](https://user-images.githubusercontent.com/29994971/81059068-ecdb0900-8ef9-11ea-8381-2255424d82b0.png)
-
-Frequency plan
-* 434.2 - SF7BW125 to SF12BW125
-* 434.4 - SF7BW125 to SF12BW125
-* 434.6 - SF7BW125 to SF12BW125
-* 433.2 - SF7BW125 to SF12BW125
-* 433.4 - SF7BW125 to SF12BW125
-* 433.6 - SF7BW125 to SF12BW125
-* 433.8 - SF7BW125 to SF12BW125
-* 434.0 - SF7BW125 to SF12BW125
