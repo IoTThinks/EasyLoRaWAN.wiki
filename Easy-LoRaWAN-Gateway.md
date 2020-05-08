@@ -7,5 +7,7 @@
 
 ## Build
 * ESP32 standard libraries
-* Create the source directory "ESP-sc-gway" and the libraries directory "libraries". 
+
+Unzip
 * When unpacking the source at github: Copy the content of the "src" directory to the Aruino IDE "ESP-sc-gway" directory and copy the contents of the "lib" to the Arduino IDE "libraries" directory;
+* Arduino IDE "libraries" directory: C:\Users\<username>\Documents\Arduino\libraries
