@@ -81,10 +81,12 @@ To join ABP into Single channel gateway
 * AT+FDR Reset Parameters to Factory Default, Keys Reserve
 * AT+NJM=0 Set to ABP mode
 * AT+ADR=0 Set the Adaptive Data Rate Off
-* AT+DR=0 Set Data Rate (SF10, 125Khz)
+* AT+DR=2 Set Data Rate (SF10, 125Khz)
 * AT+TDC=300000 Set transmit interval to 5 minutes
-* AT+CHS=470000000 Single channel mode
-* AT+DADDR=26 01 1A F1 Set Device Address to 26 01 1A F1
+* AT+CHS=433175000 Single channel mode
+* AT+RX2FQ=433175000 Frequency for RX2
+* AT+DADDR=? Get Device Address to 26 01 1A F1
+* AT+CFM=1 ConfirmedDataUp
 * ATZ Reset MCU
 
 LoRaWAN Frequency - Use Channel 0
