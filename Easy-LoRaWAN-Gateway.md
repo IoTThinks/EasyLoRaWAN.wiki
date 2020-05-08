@@ -7,4 +7,5 @@
 
 ## Build
 * ESP32 standard libraries
-* gBase64.h: https://github.com/adamvr/arduino-base64
+* Create the source directory "ESP-sc-gway" and the libraries directory "libraries". 
+* When unpacking the source at github: Copy the content of the "src" directory to the Aruino IDE "ESP-sc-gway" directory and copy the contents of the "lib" to the Arduino IDE "libraries" directory;
