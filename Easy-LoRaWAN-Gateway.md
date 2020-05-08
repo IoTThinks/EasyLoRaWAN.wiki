@@ -13,7 +13,7 @@ Unzip
 * Arduino IDE "libraries" directory: C:\Users\<username>\Documents\Arduino\libraries
 
 ## Configure
-LoRaWAN Frequency
+LoRaWAN Frequency - Use Channel 0
 * { 433175000, 125, 7, 12, 433175000, 125, 7, 12},			// Channel 0, 433.175 MHz/125 primary
 * { 433375000, 125, 7, 12, 433375000, 125, 7, 12},			// Channel 1, 433.375 MHz primary
 * { 433575000, 125, 7, 12, 433575000, 125, 7, 12},			// Channel 2, 433.575 MHz primary
@@ -23,3 +23,8 @@ LoRaWAN Frequency
 * { 434375000, 125, 7, 12, 434375000, 125, 7, 12},			// Channel 6, 434.375 MHz primary
 * { 434575000, 125, 7, 12, 434575000, 125, 7, 12},			// Channel 7, 434.575 MHz primary
 * { 434775000, 125, 7, 12, 434775000, 125, 7, 12}			// Channel 8, 434.775 MHz primary
+
+Data rate - Use DR2
+* https://docs.exploratory.engineering/lora/dr_sf/
+
+![image](https://user-images.githubusercontent.com/29994971/81059068-ecdb0900-8ef9-11ea-8381-2255424d82b0.png)
