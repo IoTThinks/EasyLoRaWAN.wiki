@@ -15,3 +15,8 @@ Easy LoRa WiKi
 ## 5. Easy LoRaWAN Node
 ### [5.1 Easy LoRaWAN Node](../wiki/Easy-LoRaWAN-Node)
 ### [5.2 Dragino LSN50 Node](../wiki/Dragino-LSN50-Node)
+
+## 6. Easy LoRaWAN App
+### [6.1 Easy LoRaWAN iOS App](../wiki/Easy-LoRaWAN-iOS-App)
+### [6.2 Easy LoRaWAN Android App](../wiki/Easy-LoRaWAN-Android-App)
+
