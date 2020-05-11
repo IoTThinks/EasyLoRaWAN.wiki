@@ -3,8 +3,10 @@ Easy LoRa WiKi
 ## [HOME](../wiki)
 ## 1. Overview
 
-## 2. Easy LoRa Portal - ThingsBoard
+## 2. Easy LoRa Portal- ThingsBoard
+### [2.1 IoT gateway](../wiki/ThingsBoard-IoT-Gateway)
 
+https://thingsboard.io/docs/iot-gateway/install/deb-installation/
 ## 3. Easy LoRaWAN Server - ChirpStack
 ### [3.3 Debug log](../wiki/ChirpStack-debug-log)
 
