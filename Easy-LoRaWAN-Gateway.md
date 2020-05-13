@@ -24,7 +24,9 @@ LoRaWAN Frequency - Use Channel 0
 * { 434575000, 125, 7, 12, 434575000, 125, 7, 12},			// Channel 7, 434.575 MHz primary
 * { 434775000, 125, 7, 12, 434775000, 125, 7, 12}			// Channel 8, 434.775 MHz primary
 
-Data rate - Use DR2
+Data rate
 * https://docs.exploratory.engineering/lora/dr_sf/
+* Use DR2 => SF10 => To change to SF9?
+* _RX2_SF 9
 
 ![image](https://user-images.githubusercontent.com/29994971/81059068-ecdb0900-8ef9-11ea-8381-2255424d82b0.png)
