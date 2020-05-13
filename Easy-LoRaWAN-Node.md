@@ -13,3 +13,7 @@ Network selection
 * https://github.com/mcci-catena/arduino-lorawan#network-selection
 * ARDUINO_LMIC_CFG_NETWORK_TTN	The Things Network	EU868, US915 (subband 1), AU915 (subband 1), AS923, AS923 Japan, KR920, IN866
 * ARDUINO_LMIC_CFG_NETWORK_CHIRPSTACK	ChirpStack.io	EU868, US915, AU915, AS923, AS923 Japan, KR920, IN866
+
+## Notes from arduino-lmic
+* https://github.com/mcci-catena/arduino-lmic
+
