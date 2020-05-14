@@ -22,5 +22,11 @@ Network selection
 ### Add new region
 * Ref: https://github.com/mcci-catena/arduino-lmic/blob/master/HOWTO-ADD-REGION.md
 
+Conversion
+* 868 => 433
+* 867 => 432
+* 869 => 434
+* 870 => 435
+
 
 
