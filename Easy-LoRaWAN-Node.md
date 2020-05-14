@@ -38,7 +38,7 @@ New files
 * src/lmic/lmic_bandplan_eu433.h
 * src/lmic/lorabase_eu433.h
 
-If use LoRaWAN
+If use Arduino_LoRaWAN library
 * https://github.com/mcci-catena/arduino-lmic/blob/master/HOWTO-ADD-REGION.md#adding-the-region-to-the-arduino_lorawan-library
 
 
