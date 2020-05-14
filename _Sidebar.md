@@ -7,7 +7,7 @@ Easy LoRa WiKi
 ### [2.1 IoT gateway](../wiki/ThingsBoard-IoT-Gateway)
 
 ## 3. Easy LoRaWAN Server - ChirpStack
-### [3.3 Configuration](../wiki/ChirpStack-configuration)
+### [3.2 Configuration](../wiki/ChirpStack-configuration)
 ### [3.3 Debug log](../wiki/ChirpStack-debug-log)
 
 ## 4. Easy LoRaWAN Gateway
