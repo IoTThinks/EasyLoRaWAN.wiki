@@ -81,7 +81,7 @@ To join ABP into Single channel gateway
 * AT+FDR Reset Parameters to Factory Default, Keys Reserve
 * AT+NJM=0 Set to ABP mode
 * AT+ADR=0 Set the Adaptive Data Rate Off
-* AT+DR=2 Set Data Rate (SF10, 125Khz)
+* AT+DR=3 Set Data Rate (SF9, 125Khz)
 * AT+TDC=300000 Set transmit interval to 5 minutes
 * AT+CHS=433175000 Single channel mode
 * AT+RX2FQ=433175000 Frequency for RX2
@@ -100,7 +100,7 @@ LoRaWAN Frequency - Use Channel 0
 * { 434575000, 125, 7, 12, 434575000, 125, 7, 12},			// Channel 7, 434.575 MHz primary
 * { 434775000, 125, 7, 12, 434775000, 125, 7, 12}			// Channel 8, 434.775 MHz primary
 
-Data rate - Use DR2
+Data rate - Use DR3
 * https://docs.exploratory.engineering/lora/dr_sf/
 
 ![image](https://user-images.githubusercontent.com/29994971/81059068-ecdb0900-8ef9-11ea-8381-2255424d82b0.png)
