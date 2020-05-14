@@ -18,7 +18,9 @@ Network selection
 
 ## Notes from arduino-lmic
 * Ref: https://github.com/mcci-catena/arduino-lmic
-* Add new region: https://github.com/mcci-catena/arduino-lmic/blob/master/HOWTO-ADD-REGION.md
+
+### Add new region
+* Ref: https://github.com/mcci-catena/arduino-lmic/blob/master/HOWTO-ADD-REGION.md
 
 src/lmic/lmic_config_preconditions.h: Already existed
 * #define LMIC_REGION_eu433    4
