@@ -29,5 +29,13 @@ Conversion rules
 * 870 => 435
 * 865 => 430
 
+Changed files
+* src/lmic/lorabase.h
+* src/lmic/lmic_config_preconditions.h
+
+New files
+* src/lmic/lmic_eu433.c
+* src/lmic/lmic_bandplan_eu433.h
+* src/lmic/lorabase_eu433.h
 
 
