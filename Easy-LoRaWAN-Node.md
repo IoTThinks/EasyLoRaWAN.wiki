@@ -7,6 +7,7 @@
 * Add 433Mhz support to LMIC: https://github.com/mcci-catena/arduino-lmic/blob/master/HOWTO-ADD-REGION.md
 * No DIO1,2 https://github.com/matthijskooijman/arduino-lmic/issues/7
 * Payload decoder: https://learn.adafruit.com/the-things-network-for-feather/payload-decoding
+* TheThingsNetwork_esp32: https://github.com/rgot-org/TheThingsNetwork_esp32
 
 ## Notes from arduino-lorawan
 * Ref: https://github.com/mcci-catena/arduino-lorawan
