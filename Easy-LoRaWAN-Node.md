@@ -25,3 +25,10 @@ Network selection
 Changes in src/lmic/lmic_config_preconditions.h
 * LMIC_REGIONS_SUPPORTED: Uncommented (1 << LMIC_REGION_eu433)
 
+Create new src/lmic/lorabase_eu433.h
+* Copy lorabase_eu868.h into lorabase_eu433.h
+
+Changes in src/lmic/lorabase.h
+
+
+
