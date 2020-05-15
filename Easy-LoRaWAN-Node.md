@@ -42,4 +42,7 @@ New files
 If use Arduino_LoRaWAN library
 * https://github.com/mcci-catena/arduino-lmic/blob/master/HOWTO-ADD-REGION.md#adding-the-region-to-the-arduino_lorawan-library
 
+## IBM LMIC
+* https://github.com/matthijskooijman/arduino-lmic/issues/238
+
 
