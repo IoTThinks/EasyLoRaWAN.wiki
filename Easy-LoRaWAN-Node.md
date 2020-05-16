@@ -68,4 +68,9 @@ Changed to 433Mhz
 * EU868_FREQ_MAX = 434900000
 * };
 
+Can run without DIO1
+* DIO0 is connected to board.
+* Short connected DIO1 to DIO0
+* .dio = {LORA_DIO0, LORA_DIO0, LMIC_UNUSED_PIN}
 
+![image](https://user-images.githubusercontent.com/29994971/82111118-e2780500-976c-11ea-99df-6e166e447480.png)
