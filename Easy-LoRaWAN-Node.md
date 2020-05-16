@@ -49,20 +49,20 @@ If use Arduino_LoRaWAN library
 Changed to 433Mhz
 * src/lmic/lorabase.h
 
-> enum {
->         EU868_F1 = 433100000,      // g1   SF7-12
->         EU868_F2 = 433300000,      // g1   SF7-12 FSK SF7/250
->         EU868_F3 = 433500000,      // g1   SF7-12
->         EU868_F4 = 432100000,      // g2   SF7-12
->         EU868_F5 = 432300000,      // g2   SF7-12
->         EU868_F6 = 434525000,      // g3   SF7-12
->         EU868_J4 = 432500000,      // g2   SF7-12  used during join
->         EU868_J5 = 432700000,      // g2   SF7-12   ditto
->         EU868_J6 = 432900000,      // g2   SF7-12   ditto
-> };
-> enum {
->         EU868_FREQ_MIN = 433050000,
->         EU868_FREQ_MAX = 434900000
-> };
+* enum {
+*         EU868_F1 = 433100000,      // g1   SF7-12
+*         EU868_F2 = 433300000,      // g1   SF7-12 FSK SF7/250
+*         EU868_F3 = 433500000,      // g1   SF7-12
+*         EU868_F4 = 432100000,      // g2   SF7-12
+*         EU868_F5 = 432300000,      // g2   SF7-12
+*         EU868_F6 = 434525000,      // g3   SF7-12
+*         EU868_J4 = 432500000,      // g2   SF7-12  used during join
+*         EU868_J5 = 432700000,      // g2   SF7-12   ditto
+*         EU868_J6 = 432900000,      // g2   SF7-12   ditto
+* };
+* enum {
+*         EU868_FREQ_MIN = 433050000,
+*         EU868_FREQ_MAX = 434900000
+* };
 
 
