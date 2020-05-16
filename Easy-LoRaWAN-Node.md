@@ -43,8 +43,11 @@ If use Arduino_LoRaWAN library
 * https://github.com/mcci-catena/arduino-lmic/blob/master/HOWTO-ADD-REGION.md#adding-the-region-to-the-arduino_lorawan-library
 
 ## IBM LMIC
-* https://github.com/matthijskooijman/arduino-lmic/issues/238
 * Config file: src/lmic/config.h (Default to EU868)
+* Changed frequencies: https://github.com/matthijskooijman/arduino-lmic/issues/238
+* Fixed channel: https://github.com/matthijskooijman/arduino-lmic/issues/120
+* No DIO support: https://github.com/matthijskooijman/arduino-lmic/pull/34
+
 
 Changed to 433Mhz
 * src/lmic/lorabase.h
