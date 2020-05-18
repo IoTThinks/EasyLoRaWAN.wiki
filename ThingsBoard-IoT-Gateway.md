@@ -27,6 +27,7 @@ Directory:
 Basic commands
 * List a directory: ls /etc/thingsboard-gateway/config 
 * View a file: less /etc/thingsboard-gateway/config/file.txt
+* Edit a file: https://www.howtoforge.com/vim-basics
 
 Multi-tenancy
 * http://v14.thingsboard.io/docs/iot-gateway/multi-tenant-configuration/
