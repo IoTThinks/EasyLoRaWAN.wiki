@@ -24,13 +24,13 @@ Directory:
 * Extension: /var/lib/thingsboard_gateway/extensions
 * Log: /var/log/thingsboard-gateway
 
-Basic commands
-* List a directory: ls /etc/thingsboard-gateway/config 
-* View a file: less /etc/thingsboard-gateway/config/file.txt
-* Edit a file: https://www.howtoforge.com/vim-basics
-
 Multi-tenancy
 * http://v14.thingsboard.io/docs/iot-gateway/multi-tenant-configuration/
 
 ## MQTT Connector
 * https://thingsboard.io/docs/iot-gateway/config/mqtt/#server-side-rpc-commands
+
+## Basic Linux commands
+* List a directory: ls /etc/thingsboard-gateway/config 
+* View a file: less /etc/thingsboard-gateway/config/file.txt
+* Edit a file: https://www.howtoforge.com/vim-basics
