@@ -76,3 +76,6 @@ Can run without DIO1 for board with non-connected DIO1
 
 Confirmed data up
 * Set last parameter to 1: https://github.com/matthijskooijman/arduino-lmic/blob/master/examples/ttn-abp/ttn-abp.ino#L142
+
+## IBM LMIC WITH NATIVE EU433
+* https://github.com/the-louie/arduino-lmic/tree/louie-add-naive-eu433-support/src/lmic
