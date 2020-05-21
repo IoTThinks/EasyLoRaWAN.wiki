@@ -1,7 +1,12 @@
 ## LoRaWAN Frequencies
+
+### EU433 - MORE POPULAR
+References
 * https://wiki.dragino.com/index.php?title=Connect_to_TTN#How_To_add_other_frequency_band_such_as_EU433
 * https://github.com/the-louie/arduino-lmic/blob/louie-add-naive-eu433-support/src/lmic/lorabase.h#L121
-### EU433 - MORE POPULAR
+* https://github.com/RAKWireless/rak_common_for_gateway/blob/master/lora/rak2245/global_conf/global_conf.eu_433.json#L24
+
+Setting
 * enum { EU433_F1 = 433175000,      // g1   SF7-12
 * EU433_F2 = 433375000,      // g1   SF7-12 FSK SF7/250
 * EU433_F3 = 433575000,      // g1   SF7-12
