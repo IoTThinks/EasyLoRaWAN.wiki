@@ -16,7 +16,7 @@
 * enum { EU433_FREQ_MIN = 433050000,
 * EU433_FREQ_MAX = 434900000 };
 
-## EU433 - TO BE DELETED
+### EU433 - TO BE DELETED
 * **{ 433100000, 125, 7, 12, 433100000, 125, 7, 12}, // Channel 0, 433.1 MHz/125 primary**
 * { 433300000, 125, 7, 12, 433300000, 125, 7, 12}, // Channel 1, 433.3 MHz/125 mandatory and (SF7BW250)
 * { 433500000, 125, 7, 12, 433500000, 125, 7, 12}, // Channel 2, 433.5 MHz/125 mandatory
