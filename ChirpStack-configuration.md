@@ -3,18 +3,18 @@
 * https://github.com/the-louie/arduino-lmic/blob/louie-add-naive-eu433-support/src/lmic/lorabase.h#L121
 ### EU433 - MORE POPULAR
 * enum { EU433_F1 = 433175000,      // g1   SF7-12
-*        EU433_F2 = 433375000,      // g1   SF7-12 FSK SF7/250
-*        EU433_F3 = 433575000,      // g1   SF7-12
-*        EU433_F4 = 433775000,      // g2   SF7-12
-*        EU433_F5 = 433975000,      // g2   SF7-12
-*        EU433_F6 = 434175000,      // g3   SF7-12
-*        EU433_J4 = 434375000,      // g2   SF7-12  used during join
-*        EU433_J5 = 434575000,      // g2   SF7-12   ditto
-*        EU433_J6 = 434775000,      // g2   SF7-12   ditto
+* EU433_F2 = 433375000,      // g1   SF7-12 FSK SF7/250
+* EU433_F3 = 433575000,      // g1   SF7-12
+* EU433_F4 = 433775000,      // g2   SF7-12
+* EU433_F5 = 433975000,      // g2   SF7-12
+* EU433_F6 = 434175000,      // g3   SF7-12
+* EU433_J4 = 434375000,      // g2   SF7-12  used during join
+* EU433_J5 = 434575000,      // g2   SF7-12   ditto
+* EU433_J6 = 434775000,      // g2   SF7-12   ditto
 
 * };
 * enum { EU433_FREQ_MIN = 433050000,
-*        EU433_FREQ_MAX = 434900000 };
+* EU433_FREQ_MAX = 434900000 };
 
 ## EU433 - TO BE DELETED
 * **{ 433100000, 125, 7, 12, 433100000, 125, 7, 12}, // Channel 0, 433.1 MHz/125 primary**
