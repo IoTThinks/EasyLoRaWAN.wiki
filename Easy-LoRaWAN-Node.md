@@ -9,6 +9,29 @@
 * Payload decoder: https://learn.adafruit.com/the-things-network-for-feather/payload-decoding
 * TheThingsNetwork_esp32: https://github.com/rgot-org/TheThingsNetwork_esp32
 
+
+## IBM LMIC
+* Config file: src/lmic/config.h (Default to EU868)
+* Changed frequencies: https://github.com/matthijskooijman/arduino-lmic/issues/238
+* Fixed channel: https://github.com/matthijskooijman/arduino-lmic/issues/120
+* No DIO support: https://github.com/matthijskooijman/arduino-lmic/pull/34
+
+Changed to 433Mhz
+* src/lmic/lorabase.h
+* Changes: https://github.com/IoTThinks/EasyLoRaWAN/wiki/ChirpStack-configuration#eu433---more-popular
+
+Can run without DIO1 for board with non-connected DIO1
+* DIO0 is connected to board.
+* Short connected DIO1 to DIO0
+* .dio = {LORA_DIO0, LORA_DIO0, LMIC_UNUSED_PIN}
+![image](https://user-images.githubusercontent.com/29994971/82111118-e2780500-976c-11ea-99df-6e166e447480.png)
+
+Confirmed data up
+* Set last parameter to 1: https://github.com/matthijskooijman/arduino-lmic/blob/master/examples/ttn-abp/ttn-abp.ino#L142
+
+## IBM LMIC WITH NATIVE EU433
+* https://github.com/the-louie/arduino-lmic/tree/louie-add-naive-eu433-support/src/lmic
+
 ## Notes from arduino-lorawan
 * Ref: https://github.com/mcci-catena/arduino-lorawan
 
@@ -34,26 +57,3 @@ New files
 
 If use Arduino_LoRaWAN library
 * https://github.com/mcci-catena/arduino-lmic/blob/master/HOWTO-ADD-REGION.md#adding-the-region-to-the-arduino_lorawan-library
-
-## IBM LMIC
-* Config file: src/lmic/config.h (Default to EU868)
-* Changed frequencies: https://github.com/matthijskooijman/arduino-lmic/issues/238
-* Fixed channel: https://github.com/matthijskooijman/arduino-lmic/issues/120
-* No DIO support: https://github.com/matthijskooijman/arduino-lmic/pull/34
-
-
-Changed to 433Mhz
-* src/lmic/lorabase.h
-* Changes: https://github.com/IoTThinks/EasyLoRaWAN/wiki/ChirpStack-configuration#eu433---more-popular
-
-Can run without DIO1 for board with non-connected DIO1
-* DIO0 is connected to board.
-* Short connected DIO1 to DIO0
-* .dio = {LORA_DIO0, LORA_DIO0, LMIC_UNUSED_PIN}
-![image](https://user-images.githubusercontent.com/29994971/82111118-e2780500-976c-11ea-99df-6e166e447480.png)
-
-Confirmed data up
-* Set last parameter to 1: https://github.com/matthijskooijman/arduino-lmic/blob/master/examples/ttn-abp/ttn-abp.ino#L142
-
-## IBM LMIC WITH NATIVE EU433
-* https://github.com/the-louie/arduino-lmic/tree/louie-add-naive-eu433-support/src/lmic
