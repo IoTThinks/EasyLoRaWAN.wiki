@@ -4,7 +4,6 @@ Easy LoRaWAN WiKi
 ## 1. Overview
 
 ## 2. Easy LoRaWAN - IoT Server
-### [2.1 IoT gateway](../wiki/ThingsBoard-IoT-Gateway)
 
 ## 3. Easy LoRaWAN - Network Server
 ### [3.2 Configuration](../wiki/ChirpStack-configuration)
